@@ -6,5 +6,5 @@ The format of a command is such:
 ## Control Codes and their values
 [//]: # (https://www.tablesgenerator.com/markdown_tables)
 
-| Value | Action | Argument Count | Values |
-|-------|--------|----------------|--------|
+| Value | Action | Argument Count | Argument Values |
+|-------|--------|----------------|-----------------|
