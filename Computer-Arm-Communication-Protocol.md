@@ -6,7 +6,7 @@ The format of a command is such:
 Given the nature of serial communication in general we are limited by several things:
 * We can only send bytes (although there are workarounds for higher width values) which means that our communication codes are limited to a maximum value of 255 
 * With the "fire hose of data" that is serial communication we cannot use value 0 for a control code as there isn't any way of discerning between sending no data and a command 
-* * Not to mention gaps between commands may send too many null chars and in turn "unalign" commands 
+- Not to mention gaps between commands may send too many null chars and in turn "unalign" commands 
 
 
 ## Control Codes and their values
