@@ -9,7 +9,7 @@ Given the nature of serial communication in general we are limited by several th
     * Not to mention gaps between commands may send too many null chars and in turn "unalign" commands 
 
 
-## Control Codes and their values
+## Current Control Codes and their values
 [//]: # (https://www.tablesgenerator.com/markdown_tables)
 
 | Value | Action            | Argument Count | Argument Values         | Description                                                                                                                                             |
